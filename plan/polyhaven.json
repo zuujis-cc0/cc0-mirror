@@ -226,7 +226,7 @@
    "group": "textures-Brick & Block",
    "category": "Brick & Block",
    "kind": "textures",
-   "bytes": 871915344
+   "bytes": 895255840
   },
   "polyhaven-textures-ceramic": {
    "group": "textures-Ceramic",
@@ -1546,7 +1546,7 @@
   },
   "adjustable_wrench": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "bab4c5d35fe7fb348027053305302a497ab625c3",
+   "hash": "ea0354dc8e0cb024b44e302bc60a9cf31ff69d49",
    "bytes": 12144254,
    "meta": {
     "kind": "models",
@@ -2026,7 +2026,7 @@
   },
   "ammo_box": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "c16dc228b4994bc2235d053decc62dd84b0b37eb",
+   "hash": "3579e18e6b57baf5173a0ecc5cfbc0ff1437304c",
    "bytes": 6286117,
    "meta": {
     "kind": "models",
@@ -3005,7 +3005,7 @@
   },
   "bananas": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "e0a8d2e4bad29eafcbff7fc2f6c6654fad7b2830",
+   "hash": "1e9f7e984f4d0a5dd7f017f37256c963061bbdbb",
    "bytes": 6960102,
    "meta": {
     "kind": "models",
@@ -3702,7 +3702,7 @@
   },
   "binder_notebook": {
    "repo": "polyhaven-models-office-and-stationery",
-   "hash": "19b74a17100b8c852b8ce520b3029609fc601fbb",
+   "hash": "1f8e0cf9d62c34e84b263aad4f607074d581ab17",
    "bytes": 6502733,
    "meta": {
     "kind": "models",
@@ -3736,7 +3736,7 @@
   },
   "binoculars": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "6dcecf864351bfc953953bec37b976d11e84115e",
+   "hash": "341014fde36a0bad13f13070a246e6bf2a3a30c6",
    "bytes": 6518521,
    "meta": {
     "kind": "models",
@@ -4408,7 +4408,7 @@
   },
   "bolt_action_rifle_7_62": {
    "repo": "polyhaven-models-weapons",
-   "hash": "151d4108d40bfd38a062ac462e8b4ad7e3df2e98",
+   "hash": "609f112c4fa5eecbbbdbb742adeb54b57f3646c2",
    "bytes": 26827924,
    "meta": {
     "kind": "models",
@@ -4563,7 +4563,7 @@
   },
   "brass_blowtorch": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "3950ac0497f70453da620e3ffc79d58f152183f2",
+   "hash": "b190463f704e8050e567cf00ce3913848a3271aa",
    "bytes": 9900628,
    "meta": {
     "kind": "models",
@@ -5285,7 +5285,7 @@
   },
   "bronze_ray_statue": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "b9b7e66c03fea3184df98729b621995efe1b09d9",
+   "hash": "03caa8d86d8b6ca60779d123434e35953988772e",
    "bytes": 8948064,
    "meta": {
     "kind": "models",
@@ -5302,7 +5302,7 @@
   },
   "bronze_shark_statue": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "2518ed29a6f461d814ac3ea29cfb3e69823fa98c",
+   "hash": "031779d644cba9325a5de998469f63d4b3056775",
    "bytes": 8657394,
    "meta": {
     "kind": "models",
@@ -5319,7 +5319,7 @@
   },
   "bronze_whale_statue": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "54411c1c54fcab5e80abbe53eb61ab4c262bdab3",
+   "hash": "008cef2e26ff90683227e205055de0202e842f85",
    "bytes": 10169006,
    "meta": {
     "kind": "models",
@@ -5831,7 +5831,7 @@
   },
   "bunsen_burner": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "8cfa0fa389cd410b0391534b3c9a9515d1bc5421",
+   "hash": "b8ad4355d89fc1aa129eef988e36250a0b53b128",
    "bytes": 9565253,
    "meta": {
     "kind": "models",
@@ -5934,7 +5934,7 @@
   },
   "caged_hanging_light": {
    "repo": "polyhaven-models-lighting",
-   "hash": "94e927bd1cfe4ed907dbcfbc509f5f9f0bcb921b",
+   "hash": "3b600bb173b5c3711e15e83775d6aa63f6ea93e7",
    "bytes": 11370056,
    "meta": {
     "kind": "models",
@@ -6055,7 +6055,7 @@
   },
   "cannon_01": {
    "repo": "polyhaven-models-weapons",
-   "hash": "a77ed3ae7c896f6480082c7c94ab1b47128a9cf8",
+   "hash": "1fbb429bc29c747d194c6020222249d414e7287a",
    "bytes": 12852507,
    "meta": {
     "kind": "models",
@@ -6517,7 +6517,7 @@
   },
   "celandine_01": {
    "repo": "polyhaven-models-nature",
-   "hash": "9aed486a831bf5dcb77621dd86039512cae57d30",
+   "hash": "52e824a80f90a3ac86f995bce133691a660ad42f",
    "bytes": 5349153,
    "meta": {
     "kind": "models",
@@ -6535,7 +6535,7 @@
   },
   "cement_bag": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "5904dc1835a413b66e756f67f8561b82fa5fcdcf",
+   "hash": "341384ea8cf5693f87e1ef7d2973170392b2c862",
    "bytes": 7022401,
    "meta": {
     "kind": "models",
@@ -6552,7 +6552,7 @@
   },
   "ceramic_pot": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "fa63130e7ddf8a865a1d4c3ec745382d0163ab31",
+   "hash": "2581f4087799e186ae60c0b2da01eebf2a0698b3",
    "bytes": 7182027,
    "meta": {
     "kind": "models",
@@ -6759,7 +6759,7 @@
   },
   "chemistry_set": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "fc23251aead732812c32d58dda83b6264aee231a",
+   "hash": "1fbfa55f7c42e8e11b48d55a415bf862c0ef0489",
    "bytes": 10109550,
    "meta": {
     "kind": "models",
@@ -7252,7 +7252,7 @@
   },
   "cigarette_case": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "9615ca36a0f9301a9812b2d66ad2c6e13a573ae8",
+   "hash": "86ad8a10d7666a111c50cc4ded57e857c217a7d3",
    "bytes": 7184486,
    "meta": {
     "kind": "models",
@@ -7269,7 +7269,7 @@
   },
   "cigarette_pack": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "182aeda41e6afdc9c13ea42c4f8f38c16cb0b53e",
+   "hash": "a7f4ef71dac045930e4e8325f1c1ed893a020697",
    "bytes": 4853315,
    "meta": {
     "kind": "models",
@@ -7320,7 +7320,7 @@
   },
   "circuit_board": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "804d8b735c30e6a9df2ae66b6307a7368ef8291b",
+   "hash": "6da94917d4ebc44ef7ac81c4d4fd552e6b01178c",
    "bytes": 12513889,
    "meta": {
     "kind": "models",
@@ -7516,7 +7516,7 @@
   },
   "classic_laptop": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "44e244f74d7fc5329b69795c5c95f105803aadc2",
+   "hash": "4f11785b862182909df7ff19814a92522ca408da",
    "bytes": 7604869,
    "meta": {
     "kind": "models",
@@ -7793,7 +7793,7 @@
   },
   "clipboard": {
    "repo": "polyhaven-models-office-and-stationery",
-   "hash": "d67455f77731d7d7927333d699907dd6451e581c",
+   "hash": "c188892fc5d2e287b65d0db5b67c2e7eb2e50118",
    "bytes": 8371123,
    "meta": {
     "kind": "models",
@@ -8713,7 +8713,7 @@
   },
   "combination_wrench": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "66f73753979a340ab6fa34460f7e4085ca7c861a",
+   "hash": "b2897468550abec4e656f44fd06f4e8c9f71f8cd",
    "bytes": 6691569,
    "meta": {
     "kind": "models",
@@ -10012,7 +10012,7 @@
   },
   "cross_pein_hammer": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "a92f2d9be69db49e6aacc1cef8c38d88f80a14a5",
+   "hash": "a83ec62f3220f8b2e295b701e4bdf6295120b256",
    "bytes": 6047559,
    "meta": {
     "kind": "models",
@@ -11052,6 +11052,23 @@
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/diagonal_parquet.png?width=192&height=192&format=webp&v=e18b1f88"
    }
   },
+  "diamond_concrete_pavers": {
+   "repo": "polyhaven-textures-brick-and-block-4",
+   "hash": "106ffd83a7f2328849481f87cffdd80465bb00a1",
+   "bytes": 23340496,
+   "meta": {
+    "kind": "textures",
+    "group": "textures-Brick & Block",
+    "category": "Brick & Block",
+    "name": "Diamond Concrete Pavers",
+    "authors": [
+     "Charlotte Baglioni"
+    ],
+    "page": "https://polyhaven.com/a/diamond_concrete_pavers",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/diamond_concrete_pavers.png?width=192&height=192&format=webp&v=a11a9fa0"
+   }
+  },
   "didelta_spinosa": {
    "repo": "polyhaven-models-nature",
    "hash": "a7a1606e4512b047d4d96b122abe227840054902",
@@ -11071,7 +11088,7 @@
   },
   "digital_wrist_watch": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "6f9042911f618186b294485af7ef8f081a3a4494",
+   "hash": "2b1803eb11b5e0490a2ba3aaf8031b99d58c717c",
    "bytes": 7933504,
    "meta": {
     "kind": "models",
@@ -11139,7 +11156,7 @@
   },
   "dining_table": {
    "repo": "polyhaven-models-furniture",
-   "hash": "5d15c817890f7babe434f57fc9d78c9a9a6ed9e1",
+   "hash": "5f5acd9c8cbacbe596526023f25f04155fa3f67a",
    "bytes": 11246491,
    "meta": {
     "kind": "models",
@@ -11602,7 +11619,7 @@
   },
   "drill_press_01": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "f3eb9da047d02b6a02c34286c4cd12008418fccc",
+   "hash": "11ce189a0f14a2d1a150254f63314dd924717cfd",
    "bytes": 11736428,
    "meta": {
     "kind": "models",
@@ -11878,7 +11895,7 @@
   },
   "dustpan": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "bcd10677bf23256c6fbf6999f032a6d4ed465081",
+   "hash": "49956088d3a97ded6528114bb645b0ce0c5b6bb0",
    "bytes": 10782661,
    "meta": {
     "kind": "models",
@@ -13028,7 +13045,7 @@
   },
   "filmstrip_projector_8mm": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "cb2fd73b23c90c63a44da80712938f5239d1990b",
+   "hash": "1b8243d3a9cde30b51f3a5b4c1a6a1e91f21c41c",
    "bytes": 9663804,
    "meta": {
     "kind": "models",
@@ -13080,7 +13097,7 @@
   },
   "fir_sapling_medium": {
    "repo": "polyhaven-models-nature",
-   "hash": "0029476c186325a03c000bb1349ec299e43f9331",
+   "hash": "5a738c907f4ab7c327fd2924f1226df57a229bf2",
    "bytes": 91409203,
    "meta": {
     "kind": "models",
@@ -13098,7 +13115,7 @@
   },
   "fir_tree_01": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "6b79f3da0de1d192fc78ab54efa5e8956af97749",
+   "hash": "a8e754a8ad8f34ec4ded95c0b47557aa04a88d5b",
    "bytes": 519139353,
    "meta": {
     "kind": "models",
@@ -13116,7 +13133,7 @@
   },
   "fire_alarm": {
    "repo": "polyhaven-models-industrial-and-infrastructure",
-   "hash": "6b0ddd79634cb983d93b7a29f3c0b96aeeaf9c4e",
+   "hash": "a465d6f7ced036b8abd97b95446243aeb778bcf0",
    "bytes": 8572605,
    "meta": {
     "kind": "models",
@@ -13202,7 +13219,7 @@
   },
   "fish_knife": {
    "repo": "polyhaven-models-weapons",
-   "hash": "951440e825e223bfa94c128370cb28de3112ab97",
+   "hash": "8bec23faa3028228c92eff6ea3f5a9203d239abf",
    "bytes": 12435102,
    "meta": {
     "kind": "models",
@@ -13219,7 +13236,7 @@
   },
   "fishermans_hat": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "a1b99c79405e31ff8a3e74b7b0d51783007e4b45",
+   "hash": "937e4fd1fce7438190eab1776462330bb1fa37e8",
    "bytes": 10825371,
    "meta": {
     "kind": "models",
@@ -13288,7 +13305,7 @@
   },
   "flood_lights": {
    "repo": "polyhaven-models-lighting",
-   "hash": "852768d8bc610b38bb8dbebd08d468d4bf8f7c91",
+   "hash": "319346f8f73ef96aab119531e465cd9d4590db64",
    "bytes": 21001213,
    "meta": {
     "kind": "models",
@@ -14807,7 +14824,7 @@
   },
   "gothic_coffee_table": {
    "repo": "polyhaven-models-furniture",
-   "hash": "05912f196d3d1f8cf861b8ffe1ad8dacd42d927e",
+   "hash": "a02fdae7edade4f375a511175ad424ae62f75bb5",
    "bytes": 11364404,
    "meta": {
     "kind": "models",
@@ -14858,7 +14875,7 @@
   },
   "gothic_statue": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "180fe034aec7158f2550b133e0ba2be9e9c1c241",
+   "hash": "a5ab34a553e56861fbfe79bd39a1ca5925b5faef",
    "bytes": 14185803,
    "meta": {
     "kind": "models",
@@ -15012,7 +15029,7 @@
   },
   "grass_bermuda_01": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "2db18033b751b1c846f98e2797539d39f155a8dc",
+   "hash": "323cb789e567505e39afaf9b36b51dcb9d39bbd8",
    "bytes": 6191257,
    "meta": {
     "kind": "models",
@@ -15063,7 +15080,7 @@
   },
   "grass_medium_01": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "c37a6bea414dac24f578f288810652add69d09fc",
+   "hash": "3566804217f7a9f53740e97bea507f573795af61",
    "bytes": 10045485,
    "meta": {
     "kind": "models",
@@ -15081,7 +15098,7 @@
   },
   "grass_medium_02": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "d05007ce4693d18c58c6a58b3db37d0804888066",
+   "hash": "e0c0b6d64b45c03684fe538c3536e327966ada97",
    "bytes": 2318804,
    "meta": {
     "kind": "models",
@@ -16010,7 +16027,7 @@
   },
   "hamburger_buns": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "73e5febb05ae9cc2246560b97feac601a56a1c3e",
+   "hash": "eff1bbe78e4795cb9a6089925c15c075ef7cab46",
    "bytes": 9936488,
    "meta": {
     "kind": "models",
@@ -16044,7 +16061,7 @@
   },
   "hand_truck": {
    "repo": "polyhaven-models-furniture",
-   "hash": "b169bd38206dbdde638e2bda547dab1ec7823c39",
+   "hash": "10f1414a40a97aefe51efb6d91f7138068652659",
    "bytes": 13542386,
    "meta": {
     "kind": "models",
@@ -16974,7 +16991,7 @@
   },
   "industrial_caged_sconce": {
    "repo": "polyhaven-models-lighting",
-   "hash": "82c0f612e6c31736976371c01ca95386b20ddaf3",
+   "hash": "39971242061767e404d9a2491b0fbb8a54fc2043",
    "bytes": 10618744,
    "meta": {
     "kind": "models",
@@ -16991,7 +17008,7 @@
   },
   "industrial_coffee_table": {
    "repo": "polyhaven-models-furniture",
-   "hash": "25e02bba0258cd7e7da15885c573e686e7513ed1",
+   "hash": "325dc407ac277974d7d2c3c24f400ab7e6bc0154",
    "bytes": 10191733,
    "meta": {
     "kind": "models",
@@ -17008,7 +17025,7 @@
   },
   "industrial_microscope": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "8a478e01a8143546913bb0c48712bdd06dcac2ee",
+   "hash": "dd681bbd040ed4564ded02e6f4b6521d1080d005",
    "bytes": 8610064,
    "meta": {
     "kind": "models",
@@ -17025,7 +17042,7 @@
   },
   "industrial_pastic_container": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "77cda45559262d55ab7c128db322f028d56de412",
+   "hash": "a8af25d96cf00d0ae340827d477614ca10703ff7",
    "bytes": 5668491,
    "meta": {
     "kind": "models",
@@ -17076,7 +17093,7 @@
   },
   "industrial_pipe_lamp": {
    "repo": "polyhaven-models-lighting",
-   "hash": "b4c7f4672f07891c0c1d0e7e082a1eea414c7ecb",
+   "hash": "547732bf26c8eaace6802636a33e41d2e9d57944",
    "bytes": 10874440,
    "meta": {
     "kind": "models",
@@ -17093,7 +17110,7 @@
   },
   "industrial_storage_cart": {
    "repo": "polyhaven-models-furniture",
-   "hash": "1885782cd204ad6fed4d96111bd713aee14fd4bf",
+   "hash": "d2b1ec4d992c8396e8ca8d13622099c97d3209cb",
    "bytes": 10103952,
    "meta": {
     "kind": "models",
@@ -17317,7 +17334,7 @@
   },
   "island_tree_01": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "29bbda3fd0ebe9974d015ba2a9d939525eb6811b",
+   "hash": "8ae1db629c59d967076a9c0acf938b1096bbc036",
    "bytes": 85411425,
    "meta": {
     "kind": "models",
@@ -17335,7 +17352,7 @@
   },
   "island_tree_02": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "4292954a33702fc0809a2b2f17a310bb36fd1aca",
+   "hash": "3a84f533aea7fd65ad3ac2e53c2038d8782fd66d",
    "bytes": 64674711,
    "meta": {
     "kind": "models",
@@ -17353,7 +17370,7 @@
   },
   "island_tree_03": {
    "repo": "polyhaven-models-nature-2",
-   "hash": "1a79cbc33b9534f23a88a1adc2ad8fcdce54505a",
+   "hash": "6652b08e7b7c6d35e4058cbebd306d23be90abe7",
    "bytes": 102921175,
    "meta": {
     "kind": "models",
@@ -17371,7 +17388,7 @@
   },
   "jacaranda_tree": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "2841c124ea9e28651baa3b47ca8828907e19aee0",
+   "hash": "90aa5008781fb95c0d79105ed9372f015d2202b7",
    "bytes": 235910195,
    "meta": {
     "kind": "models",
@@ -19284,7 +19301,7 @@
   },
   "life_jacket": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "94cef5a5cde9afe795c7cf940b7916f2cd3ea2d1",
+   "hash": "c553d46294debe04d2722c8eba98cf2f1f36965c",
    "bytes": 10647152,
    "meta": {
     "kind": "models",
@@ -19301,7 +19318,7 @@
   },
   "lifebuoy": {
    "repo": "polyhaven-models-vehicles-and-transport",
-   "hash": "623799ae1de57723ec238ea1aac86b5b061fa92b",
+   "hash": "067a981f3aafaf53e29f6db3745a4c34db142d5a",
    "bytes": 11612599,
    "meta": {
     "kind": "models",
@@ -19510,7 +19527,7 @@
   },
   "long_life_food": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "9b0c4e65bdd4d8c0f09f15dde7728afa7a8cb2c4",
+   "hash": "2384f7a46dd871dd642e2531e9f6d206db2bf4a7",
    "bytes": 8699734,
    "meta": {
     "kind": "models",
@@ -20211,7 +20228,7 @@
   },
   "medical_box": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "e88c35fdfce2d2c4e77c406f49bcf39563c2dadc",
+   "hash": "89d2b9baf5adb60bc73440b5f82437f527142aa1",
    "bytes": 8870411,
    "meta": {
     "kind": "models",
@@ -20228,7 +20245,7 @@
   },
   "medical_tape": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "7876e1644b34ec3d155efa00cd27e0ece5d8772a",
+   "hash": "a408917c739c0d7c68f3a1e013e99d57d74be113",
    "bytes": 7929804,
    "meta": {
     "kind": "models",
@@ -20434,7 +20451,7 @@
   },
   "metal_jerrycan": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "dec5eb28e40431074a34abb2cc63354559218f46",
+   "hash": "dd9d8ecb5532a9c70d7146dfa6a63cbe92689df3",
    "bytes": 13137074,
    "meta": {
     "kind": "models",
@@ -20451,7 +20468,7 @@
   },
   "metal_jerrycan_green": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "77866d0231053e819e02a2456d50bf12b5b22e5d",
+   "hash": "49ce8400cf89aa13d1a1554f4eff9f81651c698b",
    "bytes": 11766244,
    "meta": {
     "kind": "models",
@@ -20485,7 +20502,7 @@
   },
   "metal_office_desk": {
    "repo": "polyhaven-models-furniture",
-   "hash": "687c6d374d4674adb8d065aa3480b04f4f56f2b0",
+   "hash": "13ee4406fb7e01400933d6fb6fc0a852faebe799",
    "bytes": 6622599,
    "meta": {
     "kind": "models",
@@ -20536,7 +20553,7 @@
   },
   "metal_stool_01": {
    "repo": "polyhaven-models-furniture",
-   "hash": "71e47af25e18dbc9a6081c23a25c72ee5a2459f6",
+   "hash": "9438c0ee7ccb347d32a6b1fc5acaf27443d6c137",
    "bytes": 10528683,
    "meta": {
     "kind": "models",
@@ -20553,7 +20570,7 @@
   },
   "metal_stool_02": {
    "repo": "polyhaven-models-furniture",
-   "hash": "1a42bd884305ce704ceccec448fefdbe34a28619",
+   "hash": "29a398d96185a14754014ab69c60629baecb5aed",
    "bytes": 12096203,
    "meta": {
     "kind": "models",
@@ -20570,7 +20587,7 @@
   },
   "metal_stool_03": {
    "repo": "polyhaven-models-furniture",
-   "hash": "d9c705e5cb3458ede0b62a0df7754e75c8926bcb",
+   "hash": "d27c709710429c4401e3e8f239e72a9536f851e3",
    "bytes": 10441777,
    "meta": {
     "kind": "models",
@@ -20605,7 +20622,7 @@
   },
   "metal_toolbox": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "df0982cb97ade9651921bf5d76047a33a388118a",
+   "hash": "b5c79432ee933722ed8082b6990c32be47f63af4",
    "bytes": 12399476,
    "meta": {
     "kind": "models",
@@ -21082,7 +21099,7 @@
   },
   "modified_thermos": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "b54fc17f8886546ef664c28796bfcc96a6bc69a5",
+   "hash": "edb3de233eb1810874d78131858cfb0e423543ae",
    "bytes": 9108550,
    "meta": {
     "kind": "models",
@@ -21854,7 +21871,7 @@
   },
   "moon_rock_01": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "8aac337ef1b7cd03ee522258ce658dbc1bffe554",
+   "hash": "aeafdd7205404cd16f9db4c4c6c767b2dce3634f",
    "bytes": 5974698,
    "meta": {
     "kind": "models",
@@ -21874,7 +21891,7 @@
   },
   "moon_rock_02": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "91ebdf0b508b44a6cf08a5de1e23e2172d343179",
+   "hash": "0501d987ea5d6c610bd78b0222d4f2e37318d859",
    "bytes": 6591756,
    "meta": {
     "kind": "models",
@@ -21893,7 +21910,7 @@
   },
   "moon_rock_03": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "91e6ba46a8ce2620ab298cb0cabe82d60027ccb1",
+   "hash": "7583df12000464de529ac78da61a28ab7902ac30",
    "bytes": 6226948,
    "meta": {
     "kind": "models",
@@ -21912,7 +21929,7 @@
   },
   "moon_rock_04": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "80374d9ae3cf6a80f1983768987db33576a6e277",
+   "hash": "e25e9f15eb541ccde3d4ca5752fc675890f5b740",
    "bytes": 6359156,
    "meta": {
     "kind": "models",
@@ -21931,7 +21948,7 @@
   },
   "moon_rock_05": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "dcbb3649329497b8f6fc8e258f0aca901f47dca7",
+   "hash": "83fc84e1edc86ec8d277b9d7bb853f6e260e606b",
    "bytes": 6092541,
    "meta": {
     "kind": "models",
@@ -21950,7 +21967,7 @@
   },
   "moon_rock_06": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "a10f25ef675b7dee9b168613f109c6108df4f9eb",
+   "hash": "a2dc5419fb63f2dd6984c926727a875c486f4330",
    "bytes": 6113328,
    "meta": {
     "kind": "models",
@@ -21969,7 +21986,7 @@
   },
   "moon_rock_07": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "1192bc6d118965aeccede559392f836eff8a2722",
+   "hash": "436333cc0050398fad260c29ae764cb6b2383de0",
    "bytes": 5685099,
    "meta": {
     "kind": "models",
@@ -22321,7 +22338,7 @@
   },
   "mounted_fluorescent_lights": {
    "repo": "polyhaven-models-lighting",
-   "hash": "0f8286f500f15e7c1476596bec518a25695012c5",
+   "hash": "925136bf6f55350a58bffea032832379144afa3b",
    "bytes": 6481030,
    "meta": {
     "kind": "models",
@@ -23376,7 +23393,7 @@
   },
   "ocean_buoy": {
    "repo": "polyhaven-models-vehicles-and-transport",
-   "hash": "59b96a90c88cd0f8f5f07577c1a133ae40908e3d",
+   "hash": "3a5885ca9d84cc2cdf79023ac5f16e4c0fd60fb8",
    "bytes": 13091484,
    "meta": {
     "kind": "models",
@@ -23393,7 +23410,7 @@
   },
   "office_notepads": {
    "repo": "polyhaven-models-office-and-stationery",
-   "hash": "41a4f25b547807cd4c1dea9ec782319f8c996a8a",
+   "hash": "1b1e0a6083b9f9425d6ab424b6a3f3bb7553a05f",
    "bytes": 7039389,
    "meta": {
     "kind": "models",
@@ -23410,7 +23427,7 @@
   },
   "oil_tin": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "78613d51822c0601e44556acee237154b02ac0d5",
+   "hash": "85a48d5b91c63dc76dfec85f298e2db255eb1cec",
    "bytes": 9885656,
    "meta": {
     "kind": "models",
@@ -23461,7 +23478,7 @@
   },
   "old_bed_frame": {
    "repo": "polyhaven-models-furniture",
-   "hash": "520f81981bc7162368cfbb9b889264d8e3c53b57",
+   "hash": "141c47bc00c68bd63ee20e50b0e051daf4df2e32",
    "bytes": 12333656,
    "meta": {
     "kind": "models",
@@ -23512,7 +23529,7 @@
   },
   "old_drill_press": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "a96e5cf7bda67039ae79e04d97d814f147c78936",
+   "hash": "6f9c8af09bbe6af63d4a7aa9bdcb6545f1d2f9d3",
    "bytes": 8038908,
    "meta": {
     "kind": "models",
@@ -23529,7 +23546,7 @@
   },
   "old_gas_mask": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "2eb8444cb0f9cfd027d96b09364c1fd4fe9fdaf8",
+   "hash": "e356dbab84af34dd7dbe99f74aa89bc682074c26",
    "bytes": 8768476,
    "meta": {
     "kind": "models",
@@ -23580,7 +23597,7 @@
   },
   "old_military_compressor": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "68ce27286d358c0109bfefb8198d3be96cdf18b7",
+   "hash": "73c5cae4084cea8eeefd736f7d9758ad1f7ca0d2",
    "bytes": 11764051,
    "meta": {
     "kind": "models",
@@ -23597,7 +23614,7 @@
   },
   "old_military_crate": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "03f2c68403869a77c2b3b4a7b2e2e2266ba616fa",
+   "hash": "0c8e78d110a26d44ff5b0a2950b652349c642ea4",
    "bytes": 11467612,
    "meta": {
     "kind": "models",
@@ -24202,7 +24219,7 @@
   },
   "overhead_crane": {
    "repo": "polyhaven-models-industrial-and-infrastructure",
-   "hash": "2a3542eda64a36e958257ff4d679e743f0f67c2b",
+   "hash": "ece9d7fc60923ea4037e052a28bb4ceb942c8f2c",
    "bytes": 23742844,
    "meta": {
     "kind": "models",
@@ -24770,7 +24787,7 @@
   },
   "pastic_torch_6v": {
    "repo": "polyhaven-models-lighting",
-   "hash": "ddae2fd39a2382d790639d2621fd1b9deda8dd9b",
+   "hash": "c068b17284a418db761e15188efb4f433ade12c9",
    "bytes": 6838308,
    "meta": {
     "kind": "models",
@@ -25835,7 +25852,7 @@
   },
   "pine_sapling_medium": {
    "repo": "polyhaven-models-nature-3",
-   "hash": "af56623e42ba6af60745dd721297559ca06d7d76",
+   "hash": "1943203a172f7ffab2c3182f90a8de8aedda7be6",
    "bytes": 282928328,
    "meta": {
     "kind": "models",
@@ -25871,7 +25888,7 @@
   },
   "pine_tree_01": {
    "repo": "polyhaven-models-nature-4",
-   "hash": "98997b7406016d998742bd962473c5d63e14da21",
+   "hash": "443336e6669733a1866614110f1ed2680c845c46",
    "bytes": 991417983,
    "meta": {
     "kind": "models",
@@ -26372,7 +26389,7 @@
   },
   "plastic_broom": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "96b9f69289e9738a0bcfc8302e17575e0fd0a237",
+   "hash": "233ac893991343277cd5e1b9e32d9403927ab882",
    "bytes": 4630988,
    "meta": {
     "kind": "models",
@@ -26389,7 +26406,7 @@
   },
   "plastic_container": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "15344534f183e6b8c9fe2605822057d37d276f7c",
+   "hash": "6c1eaa08e92dab125eae3fe9cc44ba6fd39c5622",
    "bytes": 5207601,
    "meta": {
     "kind": "models",
@@ -26406,7 +26423,7 @@
   },
   "plastic_crate_01": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "74d27ffa75c1d477708f4dd344d500b65d376a84",
+   "hash": "36b3e3c35a3d3963a306cee3b5d0bdf3a85ac1fd",
    "bytes": 11421949,
    "meta": {
     "kind": "models",
@@ -26423,7 +26440,7 @@
   },
   "plastic_crate_02": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "499ee17caf1790ee16f2e9e7e2a54cefcca3e73c",
+   "hash": "737f7e99fed3ca816db75495d979d5258ffba7a0",
    "bytes": 6941715,
    "meta": {
     "kind": "models",
@@ -26440,7 +26457,7 @@
   },
   "plastic_crate_03": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "de0df102c2dfdda10d8a569c40579824212f0fec",
+   "hash": "aa42c4e658c76c9fbe24fc443aa24f4c8488d5c2",
    "bytes": 11599299,
    "meta": {
     "kind": "models",
@@ -26457,7 +26474,7 @@
   },
   "plastic_jerrycan": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "386cd3051e4046233e6651c9e096bafce59a9913",
+   "hash": "5ba7cf41347bb94e633efe8ef85d60cb861bead9",
    "bytes": 11464088,
    "meta": {
     "kind": "models",
@@ -26491,7 +26508,7 @@
   },
   "plastic_thermos": {
    "repo": "polyhaven-models-food-and-kitchen",
-   "hash": "1c9bd60b49a2f2e7ce581d52f00d497343352abd",
+   "hash": "3dc5d5e13456e16b511989ede0500469d4f4a7e8",
    "bytes": 6738006,
    "meta": {
     "kind": "models",
@@ -26525,7 +26542,7 @@
   },
   "pliers": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "ec99d46cafef752d6cdac71d442e200354c2a006",
+   "hash": "71c4fef26c550f5dd4247a6f2c9d9af86b38495c",
    "bytes": 8615198,
    "meta": {
     "kind": "models",
@@ -26576,7 +26593,7 @@
   },
   "pocket_watch": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "c65deb88b8fde08c0fae40bfe7db71e396446909",
+   "hash": "be5850e346399c0b0f0dbc798d24af63dcf1294d",
    "bytes": 8158674,
    "meta": {
     "kind": "models",
@@ -26732,7 +26749,7 @@
   },
   "portable_cassette_player": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "ffb24285e6fb0c78d14778860cbeab851f2f2547",
+   "hash": "98526ee649d6292d35ccf60d622932c61bd0bae2",
    "bytes": 9889720,
    "meta": {
     "kind": "models",
@@ -26749,7 +26766,7 @@
   },
   "portable_generator": {
    "repo": "polyhaven-models-industrial-and-infrastructure",
-   "hash": "1eb1caabd255ee5d737842cb7d92dc325c77d0f4",
+   "hash": "4ea064acd90f178f248c29e92bd80d653a7533af",
    "bytes": 12270066,
    "meta": {
     "kind": "models",
@@ -26766,7 +26783,7 @@
   },
   "portable_searchlight": {
    "repo": "polyhaven-models-lighting",
-   "hash": "9b5f1215694e0361ac1dd8bed7512f2f296ec634",
+   "hash": "8e3053768f76e168fb59e79c3373318cbdf7e1c8",
    "bytes": 6730257,
    "meta": {
     "kind": "models",
@@ -26783,7 +26800,7 @@
   },
   "portable_welding_cart": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "54d2c0b8e1d0da2bf8e86e668062ca0fa071f0e3",
+   "hash": "96d530209fce62f876e91af188fec5a9122f9cfa",
    "bytes": 10290423,
    "meta": {
     "kind": "models",
@@ -27079,7 +27096,7 @@
   },
   "projector_screen": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "9d6cfae28ea00c99d348c3bbf2f8e1d58731f5cd",
+   "hash": "56afe553dc33a4fe0e605fff1b63170e71841d75",
    "bytes": 14883828,
    "meta": {
     "kind": "models",
@@ -27113,7 +27130,7 @@
   },
   "propane_tank": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "a6ff4387c33f943167863372e9d7f844fbe5e25f",
+   "hash": "974d186ed5e9c9b753f93382cd9496f159aefce0",
    "bytes": 9935843,
    "meta": {
     "kind": "models",
@@ -27130,7 +27147,7 @@
   },
   "propane_torch": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "7f9c35f7b20780edd696431ae485a3ee6f0023ab",
+   "hash": "de6fde60ba05ee6bf354472d1d5c35574db1d9e2",
    "bytes": 7399016,
    "meta": {
     "kind": "models",
@@ -27147,7 +27164,7 @@
   },
   "propane_torch_02": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "3cff2f282abcd635b3653ff4a4dcbee6fdb901e4",
+   "hash": "6b693cd6eaadd841b9f85784462592a782fe48ca",
    "bytes": 7515626,
    "meta": {
     "kind": "models",
@@ -28854,7 +28871,7 @@
   },
   "retro_multimeter": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "53bc11f4783d6aa428add6ff0096328bb169d4f1",
+   "hash": "10e1058790e5f1459500a6b83603a1e1ffa73497",
    "bytes": 5366093,
    "meta": {
     "kind": "models",
@@ -30989,7 +31006,7 @@
   },
   "round_spectacles": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "35737e3f6dce1f4fdfca27bfba9c4e8abd0ce482",
+   "hash": "8c9719303aaebe15cd0081814490358cf4bde728",
    "bytes": 7714693,
    "meta": {
     "kind": "models",
@@ -31074,7 +31091,7 @@
   },
   "rubber_boots": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "42cc529377cae934a22cdfb5f3cbf4db14a2a6bc",
+   "hash": "c4b854d3d22b7bd80a772d1e0faf36d055b7ecc4",
    "bytes": 6864714,
    "meta": {
     "kind": "models",
@@ -31331,7 +31348,7 @@
   },
   "rusted_hacksaw": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "6dc86476881d23f68914fab5546ce28e1194b796",
+   "hash": "61477b9dd4554c3abdc06ed714e76df1bfd54cf1",
    "bytes": 9080372,
    "meta": {
     "kind": "models",
@@ -32085,7 +32102,7 @@
   },
   "screwdriver": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "667f439fbe86ebf2b6e2ec106bf36b3ddcd9494d",
+   "hash": "1cd588d346316b8f778807f94f1550e8b66ffae1",
    "bytes": 6705483,
    "meta": {
     "kind": "models",
@@ -32102,7 +32119,7 @@
   },
   "screwdrivers_02": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "76d1024374cb0fdc6cd46d2ea0d07848c4d0d6a2",
+   "hash": "5bb32ab09e4a038cd742824cff065f6f2891ae29",
    "bytes": 9086472,
    "meta": {
     "kind": "models",
@@ -32224,7 +32241,7 @@
   },
   "seadogs_compass": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "47241f01ef012f81e068401649409183db7e503c",
+   "hash": "795c1138e5665cfcea40fa4bde6371498834d163",
    "bytes": 10730054,
    "meta": {
     "kind": "models",
@@ -32450,7 +32467,7 @@
   },
   "service_pistol": {
    "repo": "polyhaven-models-weapons",
-   "hash": "86bdbd0d905e64817287588732c07588b09b980e",
+   "hash": "13d07c68a498e4de5b8e584cac68e985cfc0d508",
    "bytes": 11640437,
    "meta": {
     "kind": "models",
@@ -32708,7 +32725,7 @@
   },
   "side_table_tall_01": {
    "repo": "polyhaven-models-furniture",
-   "hash": "f196a7fccc418df0e29faf5db2cb4a91b9dcdc71",
+   "hash": "74237ec0d9fda46ee621a903b23fbbdf0e1e856a",
    "bytes": 6479712,
    "meta": {
     "kind": "models",
@@ -32725,7 +32742,7 @@
   },
   "signal_flashlight": {
    "repo": "polyhaven-models-lighting",
-   "hash": "df6171714af44a5b9f0006e7a3247a0a8ef9e907",
+   "hash": "0626e2ad6bb66447b8595f61d1f0e9f7d46569dd",
    "bytes": 9134976,
    "meta": {
     "kind": "models",
@@ -33329,7 +33346,7 @@
   },
   "small_lpg_tank": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "f15a80eccdef60165c29e86f7955a8e679943902",
+   "hash": "c193e693b561bbc67488e22e090ac97f9fa0c314",
    "bytes": 12057339,
    "meta": {
     "kind": "models",
@@ -33363,7 +33380,7 @@
   },
   "small_plastic_torch": {
    "repo": "polyhaven-models-lighting",
-   "hash": "38d8326f0116b436ae0098909a7ac0fa32cab57b",
+   "hash": "71f862f6af308067d9bb6f382ff0015594be21b9",
    "bytes": 10030405,
    "meta": {
     "kind": "models",
@@ -34525,7 +34542,7 @@
   },
   "stationery_supplies": {
    "repo": "polyhaven-models-office-and-stationery",
-   "hash": "4dbacd04f75f1ccd853db5f56a6a891359c5fa31",
+   "hash": "4904abefbe8679d60a0604b6ea4e39826130a2fc",
    "bytes": 9112096,
    "meta": {
     "kind": "models",
@@ -34644,7 +34661,7 @@
   },
   "stick_grenade": {
    "repo": "polyhaven-models-weapons",
-   "hash": "5b8bdc3da716087c7e5c066c4e11184f07777f13",
+   "hash": "427c2bab2d46c756c87cfe41ea7965d034093090",
    "bytes": 9138799,
    "meta": {
     "kind": "models",
@@ -35979,7 +35996,7 @@
   },
   "sungka_board_02": {
    "repo": "polyhaven-models-leisure",
-   "hash": "343a77c8c6da8429ecf0838f1abcb2105e572ebd",
+   "hash": "2305c7eb0f8cd48ebcc2f9c1a7e5c53fdbe83dea",
    "bytes": 9926097,
    "meta": {
     "kind": "models",
@@ -36590,7 +36607,7 @@
   },
   "television_02": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "f4262124540572dc20120714aaa2de8a8b0e4655",
+   "hash": "0bd4d8d7d4d47aa2e4dba9df370014470d92e63b",
    "bytes": 5031668,
    "meta": {
     "kind": "models",
@@ -37126,7 +37143,7 @@
   },
   "tongue_groove_pliers": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "925a1957e74ba4e22570e59844232e5682c80dd3",
+   "hash": "bd1958df920a174a3e1ef77f54f4420605475e6f",
    "bytes": 9361822,
    "meta": {
     "kind": "models",
@@ -37143,7 +37160,7 @@
   },
   "tool_cart": {
    "repo": "polyhaven-models-furniture",
-   "hash": "05721491e72ee7cf51d9e1acca348145e5a0565c",
+   "hash": "ffd5240692136646c8dd6bb237aa08ec8410d805",
    "bytes": 12114593,
    "meta": {
     "kind": "models",
@@ -37177,7 +37194,7 @@
   },
   "trashbag": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "d291da0b535dffda7f7262b5e9210c93892576f7",
+   "hash": "0ff71c1bedfb8217f9a99b0f01090a0e45f940be",
    "bytes": 6866631,
    "meta": {
     "kind": "models",
@@ -37246,7 +37263,7 @@
   },
   "tree_small_02": {
    "repo": "polyhaven-models-nature-5",
-   "hash": "5fe4637be7454be81ee92fc68a7938b56d20c613",
+   "hash": "037f0625ac1eb363f3b1e2ff75813f248496c67b",
    "bytes": 121200309,
    "meta": {
     "kind": "models",
@@ -38043,7 +38060,7 @@
   },
   "vintage_binocular": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "a0e6413e0a5f69c98aa8681f673dc2b0b6809e22",
+   "hash": "db2984025aaf41f8004d497084e279a52ff35ba0",
    "bytes": 10050237,
    "meta": {
     "kind": "models",
@@ -38094,7 +38111,7 @@
   },
   "vintage_day_bed": {
    "repo": "polyhaven-models-furniture",
-   "hash": "18d7bb12a9c6a6290dae8a32f015167d5d41c29e",
+   "hash": "36111abb8db67269a862028b8f39343f7bf262b9",
    "bytes": 11153190,
    "meta": {
     "kind": "models",
@@ -38111,7 +38128,7 @@
   },
   "vintage_electric_kettle": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "6de2f0161fe1e0f8eb1138daf0985ee865511290",
+   "hash": "04d8f124bf7374c018e208ae5e3b028514871f21",
    "bytes": 9522527,
    "meta": {
     "kind": "models",
@@ -38128,7 +38145,7 @@
   },
   "vintage_flashlight": {
    "repo": "polyhaven-models-lighting",
-   "hash": "90669e64aa1bf85684f2fdef801e8ae2cbe7a8e6",
+   "hash": "87da023e8bb5fc2436e223d0ba31e5cdfb46d653",
    "bytes": 6409809,
    "meta": {
     "kind": "models",
@@ -38145,7 +38162,7 @@
   },
   "vintage_grandfather_clock_01": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "225a23b74efa589c46b353905b3a5d18718ec80d",
+   "hash": "12fcf527dcce0b3c73e9e060a150cf900ed9b782",
    "bytes": 9150195,
    "meta": {
     "kind": "models",
@@ -38181,7 +38198,7 @@
   },
   "vintage_lighter": {
    "repo": "polyhaven-models-apparel-and-personal-items",
-   "hash": "3d54de3d765d4422a9e2dc14024bc19af1d7d9ae",
+   "hash": "362cb4cd567347ecf09d866686320f3ef37e4b31",
    "bytes": 7331074,
    "meta": {
     "kind": "models",
@@ -38215,7 +38232,7 @@
   },
   "vintage_microscope": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "1ec0dfddbf0c79a3b8c34a3e794848aa145ebed9",
+   "hash": "22ed4ab2900167f5d3e408f9d35c46ec4cb6a8b7",
    "bytes": 7392568,
    "meta": {
     "kind": "models",
@@ -38232,7 +38249,7 @@
   },
   "vintage_microwave": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "f87772eb5c4a10e48b84c176c94f2a25f042accc",
+   "hash": "9f6953009c47bad5691b6ccdf355bd44f47e1fd4",
    "bytes": 6522039,
    "meta": {
     "kind": "models",
@@ -38283,7 +38300,7 @@
   },
   "vintage_radio_transceiver": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "f343f538ee1b638da93aeaf450e50e428a57a2f4",
+   "hash": "ceb9bf15287f4454982deb41a8ca432f51549bc6",
    "bytes": 22917180,
    "meta": {
     "kind": "models",
@@ -38300,7 +38317,7 @@
   },
   "vintage_spacecraft_instrument": {
    "repo": "polyhaven-models-electronics-and-appliances",
-   "hash": "3aec81c994124de931920043b0fa287c0f23a96c",
+   "hash": "7753244d4cc56051c60ac79e4e96e2fed85809aa",
    "bytes": 10173225,
    "meta": {
     "kind": "models",
@@ -38317,7 +38334,7 @@
   },
   "vintage_stapler": {
    "repo": "polyhaven-models-office-and-stationery",
-   "hash": "4702671d2522027c1c1c098099d04dbae6a68774",
+   "hash": "fa97be3df2ec90b6136ecf6a3adb12fe6b789f9d",
    "bytes": 10530431,
    "meta": {
     "kind": "models",
@@ -38351,7 +38368,7 @@
   },
   "vintage_telephone_wall_clock": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "976b18cea2b7303dbd4af20021bfcc5e498c4da7",
+   "hash": "9f205daba58958aae9558b07c12a32673333c380",
    "bytes": 11486153,
    "meta": {
     "kind": "models",
@@ -38386,7 +38403,7 @@
   },
   "vintage_wooden_drawer_01": {
    "repo": "polyhaven-models-furniture",
-   "hash": "e123322194b22d562cb904ca42419c59c6a9f4d2",
+   "hash": "e69bd9d075f5690013ddc01c1ce9534cab9c0657",
    "bytes": 8771909,
    "meta": {
     "kind": "models",
@@ -38507,7 +38524,7 @@
   },
   "wall_clock": {
    "repo": "polyhaven-models-decor-and-art",
-   "hash": "4057cadbc0e1620d16275c230bf031ced39378a1",
+   "hash": "fc0ad245260fa648e218d18da62574fea75aac33",
    "bytes": 6337438,
    "meta": {
     "kind": "models",
@@ -40121,7 +40138,7 @@
   },
   "wooden_broom": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "24370350833793d8ac46995502178ef1324ff05c",
+   "hash": "904cce22fb05bb6bef9516a748b4d81ebc54153f",
    "bytes": 13930603,
    "meta": {
     "kind": "models",
@@ -40362,7 +40379,7 @@
   },
   "wooden_ladder": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "6be946b83102f13c42165cd9c4c13cc0cce50608",
+   "hash": "1eb972069ef0ca5548d764c37713e44e5b9d665b",
    "bytes": 11230042,
    "meta": {
     "kind": "models",
@@ -40379,7 +40396,7 @@
   },
   "wooden_ladder_02": {
    "repo": "polyhaven-models-tools-and-equipment",
-   "hash": "e84aca254b2d7b286a44bbe4a51b04954f10e394",
+   "hash": "4db599c7a9d090c5663610eb2fdba8cdeddf3957",
    "bytes": 10694963,
    "meta": {
     "kind": "models",
@@ -40430,7 +40447,7 @@
   },
   "wooden_military_crate": {
    "repo": "polyhaven-models-containers-and-storage",
-   "hash": "b9d3d18a67e72d739f6be8ffe564827fc8e25cdb",
+   "hash": "bf699a1c07429b8f9784542ea69de611b260ae4e",
    "bytes": 12580498,
    "meta": {
     "kind": "models",
@@ -41097,7 +41114,7 @@
   },
   "worn_metal_rack": {
    "repo": "polyhaven-models-furniture",
-   "hash": "352dfdcf30b7a585c2708b04970bb9e1524363e1",
+   "hash": "5bed308294006c2efe5bb02212e72fb8c4192628",
    "bytes": 8529291,
    "meta": {
     "kind": "models",
