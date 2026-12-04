@@ -4,7 +4,7 @@
    "group": "hdris-Abandoned & Ruins",
    "category": "Abandoned & Ruins",
    "kind": "hdris",
-   "bytes": 513704020
+   "bytes": 521943763
   },
   "polyhaven-hdris-coast-and-water": {
    "group": "hdris-Coast & Water",
@@ -3558,6 +3558,24 @@
     "page": "https://polyhaven.com/a/bellapais_abbey_cloister",
     "thumb_ext": "webp",
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/bellapais_abbey_cloister.png?width=192&height=192&format=webp&v=50344450"
+   }
+  },
+  "bellapais_abbey_ruins": {
+   "repo": "polyhaven-hdris-abandoned-and-ruins",
+   "hash": "0c99ae4ce38e6cc1bfd41809914974b8286653b2",
+   "bytes": 8239743,
+   "meta": {
+    "kind": "hdris",
+    "group": "hdris-Abandoned & Ruins",
+    "category": "Abandoned & Ruins",
+    "name": "Bellapais Abbey Ruins",
+    "authors": [
+     "Dimitrios Savva",
+     "Jarod Guest"
+    ],
+    "page": "https://polyhaven.com/a/bellapais_abbey_ruins",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/bellapais_abbey_ruins.png?width=192&height=192&format=webp&v=480dbb45"
    }
   },
   "belvedere": {
