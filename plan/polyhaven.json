@@ -36538,7 +36538,7 @@
   },
   "tatami_mat_borderless": {
    "repo": "polyhaven-textures-textiles-and-leather-3",
-   "hash": "9e9bc59df86ecffd1dd2cc31fe0f95821be2ab84",
+   "hash": "f11256db4eccbfdd343e470896f00ff42c46ce59",
    "bytes": 18352733,
    "meta": {
     "kind": "textures",
@@ -36550,7 +36550,7 @@
     ],
     "page": "https://polyhaven.com/a/tatami_mat_borderless",
     "thumb_ext": "webp",
-    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/tatami_mat_borderless.png?width=192&height=192&format=webp&v=be54bfbe"
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/tatami_mat_borderless.png?width=192&height=192&format=webp&v=3f08adaa"
    }
   },
   "tea_set_01": {
