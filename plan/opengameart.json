@@ -154,7 +154,7 @@
    "group": "2d-art",
    "category": "",
    "kind": "2d-art",
-   "bytes": 651491553
+   "bytes": 652174242
   },
   "opengameart-2d-art-4": {
    "group": "2d-art",
@@ -904,7 +904,7 @@
    "group": "music",
    "category": "",
    "kind": "music",
-   "bytes": 253225767
+   "bytes": 333170640
   },
   "opengameart-music-9": {
    "group": "music",
@@ -236645,6 +236645,30 @@
     ]
    }
   },
+  "inflate-us-remix": {
+   "repo": "opengameart-music-81",
+   "hash": "6e98e49ab9ed45f2378a14462c55c46d83f51bd9",
+   "bytes": 2405271,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "Inflate Us - Remix",
+    "authors": [
+     "Technodono"
+    ],
+    "page": "https://opengameart.org/content/inflate-us-remix",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "inflate_us_-_remix_0.mp3",
+      "url": "https://opengameart.org/sites/default/files/inflate_us_-_remix_0.mp3",
+      "size": 2405271
+     }
+    ]
+   }
+  },
   "info-box": {
    "repo": "opengameart-2d-art-29",
    "hash": "32cda77f9650a9704a00fe74c2559a917599033e",
@@ -240512,6 +240536,30 @@
     ]
    }
   },
+  "isometric-high-rise-building-real-estates-offices": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "3dddacc2c697b5665809fecd8a4eba08d31384fa",
+   "bytes": 622645,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Isometric high rise building - real estates offices",
+    "authors": [
+     "lucius39"
+    ],
+    "page": "https://opengameart.org/content/isometric-high-rise-building-real-estates-offices",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/building_10.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "building_high-rise_real_estates.7z",
+      "url": "https://opengameart.org/sites/default/files/building_high-rise_real_estates.7z",
+      "size": 622645
+     }
+    ]
+   }
+  },
   "isometric-house-pack": {
    "repo": "opengameart-2d-art-19",
    "hash": "dc0a8a56a6fea602f72037daebfc9b338b2010a2",
@@ -241024,6 +241072,30 @@
       "name": "mugs-and-torches.blend",
       "url": "https://opengameart.org/sites/default/files/mugs-and-torches.blend",
       "size": 21824476
+     }
+    ]
+   }
+  },
+  "isometric-multi-family-building": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "55328585064f02657dfabc5b08a07e777b911dc4",
+   "bytes": 60044,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Isometric multi-family building",
+    "authors": [
+     "lucius39"
+    ],
+    "page": "https://opengameart.org/content/isometric-multi-family-building",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/multi-family_0.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "isometric_multi_family_building.zip",
+      "url": "https://opengameart.org/sites/default/files/isometric_multi_family_building.zip",
+      "size": 60044
      }
     ]
    }
@@ -245513,6 +245585,35 @@
       "name": "jetskyspritesandtileset.zip",
       "url": "https://opengameart.org/sites/default/files/jetskyspritesandtileset.zip",
       "size": 594173
+     }
+    ]
+   }
+  },
+  "jetstream-joyride-looping": {
+   "repo": "opengameart-music-81",
+   "hash": "49da332c77273657d5344c43369f1445d8ccbfa3",
+   "bytes": 5643954,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "Jetstream Joyride [Looping]",
+    "authors": [
+     "Technodono"
+    ],
+    "page": "https://opengameart.org/content/jetstream-joyride-looping",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "jetstream_joyride_0.mp3",
+      "url": "https://opengameart.org/sites/default/files/jetstream_joyride_0.mp3",
+      "size": 3077768
+     },
+     {
+      "name": "jetstream_joyride_loop.mp3",
+      "url": "https://opengameart.org/sites/default/files/jetstream_joyride_loop.mp3",
+      "size": 2566186
      }
     ]
    }
@@ -428960,6 +429061,30 @@
     ]
    }
   },
+  "strange-voices": {
+   "repo": "opengameart-music-81",
+   "hash": "11c5384990f4fb77523b47133772cd23c1514253",
+   "bytes": 34751864,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "Strange Voices",
+    "authors": [
+     "oglsdl"
+    ],
+    "page": "https://opengameart.org/content/strange-voices",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "strange_voices.flac",
+      "url": "https://opengameart.org/sites/default/files/strange_voices.flac",
+      "size": 34751864
+     }
+    ]
+   }
+  },
   "strange-wireframe-sphere": {
    "repo": "opengameart-3d-art-23",
    "hash": "3832ec8d65f20e0dbe62b0b877fdaef411863e39",
@@ -447668,6 +447793,35 @@
       "name": "legendofbrometheus_0.mp3",
       "url": "https://opengameart.org/sites/default/files/legendofbrometheus_0.mp3",
       "size": 1921115
+     }
+    ]
+   }
+  },
+  "the-leviathan": {
+   "repo": "opengameart-music-81",
+   "hash": "569dd5ec7e3ffe778c394bb5448d490b4da87638",
+   "bytes": 37143784,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "The Leviathan",
+    "authors": [
+     "Eldritch Grim"
+    ],
+    "page": "https://opengameart.org/content/the-leviathan",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/leviathan-cover-feature.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "leviathan_0.wav",
+      "url": "https://opengameart.org/sites/default/files/leviathan_0.wav",
+      "size": 32694350
+     },
+     {
+      "name": "leviathan_2.mp3",
+      "url": "https://opengameart.org/sites/default/files/leviathan_2.mp3",
+      "size": 4449434
      }
     ]
    }

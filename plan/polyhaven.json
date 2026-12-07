@@ -228,6 +228,12 @@
    "kind": "textures",
    "bytes": 895255840
   },
+  "polyhaven-textures-brick-and-block-5": {
+   "group": "textures-Brick & Block",
+   "category": "Brick & Block",
+   "kind": "textures",
+   "bytes": 18808059
+  },
   "polyhaven-textures-ceramic": {
    "group": "textures-Ceramic",
    "category": "Ceramic",
@@ -28404,6 +28410,23 @@
     "page": "https://polyhaven.com/a/red_brick_03",
     "thumb_ext": "webp",
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/red_brick_03.png?width=192&height=192&format=webp&v=ecc91b8b"
+   }
+  },
+  "red_brick_floor": {
+   "repo": "polyhaven-textures-brick-and-block-5",
+   "hash": "fef2703259218231ce387ec8bf941fd20df787f5",
+   "bytes": 18808059,
+   "meta": {
+    "kind": "textures",
+    "group": "textures-Brick & Block",
+    "category": "Brick & Block",
+    "name": "Red Brick Floor",
+    "authors": [
+     "Charlotte Baglioni"
+    ],
+    "page": "https://polyhaven.com/a/red_brick_floor",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/red_brick_floor.png?width=192&height=192&format=webp&v=b7d5d3bb"
    }
   },
   "red_brick_pavers": {
