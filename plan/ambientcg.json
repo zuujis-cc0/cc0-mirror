@@ -202,7 +202,13 @@
    "group": "materials-Facade",
    "category": "Facade",
    "kind": "materials",
-   "bytes": 650090439
+   "bytes": 888247951
+  },
+  "ambientcg-materials-facade-2": {
+   "group": "materials-Facade",
+   "category": "Facade",
+   "kind": "materials",
+   "bytes": 64770674
   },
   "ambientcg-materials-granite": {
    "group": "materials-Granite",
@@ -640,7 +646,7 @@
    "group": "substances-All",
    "category": "",
    "kind": "substances",
-   "bytes": 95283238
+   "bytes": 96172156
   },
   "ambientcg-terrains": {
    "group": "terrains-All",
@@ -29881,6 +29887,471 @@
     ]
    }
   },
+  "Facade021A": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "995dcd1a559db6cb2287dcd2612824e7a733bde8",
+   "bytes": 19796587,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 021 A",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade021A",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade021A.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade021A_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021A_1K-JPG.zip",
+      "size": 5683438,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade021A_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021A_2K-JPG.zip",
+      "size": 14113149,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade021B": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "63ea5385a44aeab965d5531a25fe477680f39855",
+   "bytes": 20247079,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 021 B",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade021B",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade021B.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade021B_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021B_1K-JPG.zip",
+      "size": 5920738,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade021B_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021B_2K-JPG.zip",
+      "size": 14326341,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade021C": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "a0c39908009795f3de4ce3fb7b38e44b7d1e1577",
+   "bytes": 21245791,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 021 C",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade021C",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade021C.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade021C_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021C_1K-JPG.zip",
+      "size": 6006398,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade021C_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade021C_2K-JPG.zip",
+      "size": 15239393,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade022A": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "8352ee64326e565e5fbcf490b52cb7d9e676c1a2",
+   "bytes": 25126196,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 022 A",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade022A",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade022A.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade022A_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022A_1K-JPG.zip",
+      "size": 6556076,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade022A_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022A_2K-JPG.zip",
+      "size": 18570120,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade022B": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "24ff5f21703d721786ced70696ccd68a0e2fe2fb",
+   "bytes": 25903334,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 022 B",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade022B",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade022B.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade022B_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022B_1K-JPG.zip",
+      "size": 6871577,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade022B_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022B_2K-JPG.zip",
+      "size": 19031757,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade022C": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "1420f0eadf5ff76fa7feb3cb6997ee98c968b369",
+   "bytes": 26651754,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 022 C",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade022C",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade022C.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade022C_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022C_1K-JPG.zip",
+      "size": 6877807,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade022C_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade022C_2K-JPG.zip",
+      "size": 19773947,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade023A": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "894c63d7a3542cba20356de92051118b5bd1add9",
+   "bytes": 15303892,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 023 A",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade023A",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade023A.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade023A_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023A_1K-JPG.zip",
+      "size": 4890923,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade023A_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023A_2K-JPG.zip",
+      "size": 10412969,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade023B": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "40b476dcd6927c169ddfea6f68f926e9b22f9a4c",
+   "bytes": 17010570,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 023 B",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade023B",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade023B.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade023B_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023B_1K-JPG.zip",
+      "size": 5416453,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade023B_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023B_2K-JPG.zip",
+      "size": 11594117,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade023C": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "5ca0ae1ede82345bef6323b063d1ec058dd36018",
+   "bytes": 18606314,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 023 C",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade023C",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade023C.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade023C_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023C_1K-JPG.zip",
+      "size": 5682053,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade023C_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade023C_2K-JPG.zip",
+      "size": 12924261,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade024A": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "78a04049e3fc8858ee57451630e2e499200c6292",
+   "bytes": 15466270,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 024 A",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade024A",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade024A.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade024A_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024A_1K-JPG.zip",
+      "size": 4562468,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade024A_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024A_2K-JPG.zip",
+      "size": 10903802,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade024B": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "624048a834a908fe9b82bbdb4d084eb1ab21d005",
+   "bytes": 16204276,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 024 B",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade024B",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade024B.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade024B_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024B_1K-JPG.zip",
+      "size": 4821175,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade024B_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024B_2K-JPG.zip",
+      "size": 11383101,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade024C": {
+   "repo": "ambientcg-materials-facade",
+   "hash": "99af6d375c68e04de6c4b99687e6f345570e299a",
+   "bytes": 16595449,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 024 C",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade024C",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade024C.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade024C_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024C_1K-JPG.zip",
+      "size": 4811857,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade024C_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade024C_2K-JPG.zip",
+      "size": 11783592,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade025A": {
+   "repo": "ambientcg-materials-facade-2",
+   "hash": "87cf8c04631404fa77850ab16939457778fc7b29",
+   "bytes": 20599044,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 025 A",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade025A",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade025A.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade025A_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025A_1K-JPG.zip",
+      "size": 5728203,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade025A_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025A_2K-JPG.zip",
+      "size": 14870841,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade025B": {
+   "repo": "ambientcg-materials-facade-2",
+   "hash": "c2a21c5eb73e03a1bfcc4bff38ba748824176b04",
+   "bytes": 21488682,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 025 B",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade025B",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade025B.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade025B_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025B_1K-JPG.zip",
+      "size": 6063973,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade025B_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025B_2K-JPG.zip",
+      "size": 15424709,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
+  "Facade025C": {
+   "repo": "ambientcg-materials-facade-2",
+   "hash": "a700cfb94fc9dbdea7870c76a5aab8837dff4e87",
+   "bytes": 22682948,
+   "meta": {
+    "kind": "materials",
+    "group": "materials-Facade",
+    "category": "Facade",
+    "name": "Facade 025 C",
+    "authors": [],
+    "page": "https://ambientcg.com/a/Facade025C",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Facade025C.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "Facade025C_1K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025C_1K-JPG.zip",
+      "size": 6111618,
+      "attribute": "1K-JPG",
+      "type": "zip"
+     },
+     {
+      "name": "Facade025C_2K-JPG.zip",
+      "url": "https://ambientcg.com/get?file=Facade025C_2K-JPG.zip",
+      "size": 16571330,
+      "attribute": "2K-JPG",
+      "type": "zip"
+     }
+    ]
+   }
+  },
   "FacadeSubstance001": {
    "repo": "ambientcg-substances",
    "hash": "4c36a28c40cefb186518d6656e48db2a693cd9d6",
@@ -29971,6 +30442,30 @@
       "name": "FacadeSubstance004_COMPILED.sbsar",
       "url": "https://ambientcg.com/get?file=FacadeSubstance004_COMPILED.sbsar",
       "size": 1226915,
+      "attribute": "COMPILED",
+      "type": "sbsar"
+     }
+    ]
+   }
+  },
+  "FacadeSubstance005": {
+   "repo": "ambientcg-substances-2",
+   "hash": "909df0f76baf3f4b35a91bf10d02a6a130190a9d",
+   "bytes": 888918,
+   "meta": {
+    "kind": "substances",
+    "group": "substances-All",
+    "category": "",
+    "name": "Facade Substance 005",
+    "authors": [],
+    "page": "https://ambientcg.com/a/FacadeSubstance005",
+    "thumb": "https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/FacadeSubstance005.png",
+    "thumb_ext": "png",
+    "downloads": [
+     {
+      "name": "FacadeSubstance005_COMPILED.sbsar",
+      "url": "https://ambientcg.com/get?file=FacadeSubstance005_COMPILED.sbsar",
+      "size": 888918,
       "attribute": "COMPILED",
       "type": "sbsar"
      }

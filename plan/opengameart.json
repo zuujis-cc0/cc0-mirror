@@ -154,7 +154,7 @@
    "group": "2d-art",
    "category": "",
    "kind": "2d-art",
-   "bytes": 652174242
+   "bytes": 652278873
   },
   "opengameart-2d-art-4": {
    "group": "2d-art",
@@ -322,7 +322,7 @@
    "group": "3d-art",
    "category": "",
    "kind": "3d-art",
-   "bytes": 506904143
+   "bytes": 507654009
   },
   "opengameart-3d-art-3": {
    "group": "3d-art",
@@ -406,7 +406,7 @@
    "group": "kenney-3d-art",
    "category": "Kenney",
    "kind": "3d-art",
-   "bytes": 187223527
+   "bytes": 195296306
   },
   "opengameart-kenney-document": {
    "group": "kenney-document",
@@ -240536,6 +240536,54 @@
     ]
    }
   },
+  "isometric-high-rise-building": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "c3b7a5236b484ea68b0b1e188ca6c3dce3521572",
+   "bytes": 54745,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Isometric high rise building",
+    "authors": [
+     "lucius39"
+    ],
+    "page": "https://opengameart.org/content/isometric-high-rise-building",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/building-high-rise-8.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "building_high-rise.7z",
+      "url": "https://opengameart.org/sites/default/files/building_high-rise.7z",
+      "size": 54745
+     }
+    ]
+   }
+  },
+  "isometric-high-rise-building-2": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "b35ad23f5b589d705ecd5e993a1dacd785c54a61",
+   "bytes": 49435,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Isometric high rise building 2",
+    "authors": [
+     "lucius39"
+    ],
+    "page": "https://opengameart.org/content/isometric-high-rise-building-2",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/building_9.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "high-rise_2.7z",
+      "url": "https://opengameart.org/sites/default/files/high-rise_2.7z",
+      "size": 49435
+     }
+    ]
+   }
+  },
   "isometric-high-rise-building-real-estates-offices": {
    "repo": "opengameart-2d-art-32",
    "hash": "3dddacc2c697b5665809fecd8a4eba08d31384fa",
@@ -337990,6 +338038,30 @@
     ]
    }
   },
+  "pixel-vase": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "841015c80a8496a73828a78e8602231b286efca8",
+   "bytes": 451,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Pixel Vase",
+    "authors": [
+     "Adrian2009"
+    ],
+    "page": "https://opengameart.org/content/pixel-vase",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/vase_5.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "vase_4.png",
+      "url": "https://opengameart.org/sites/default/files/vase_4.png",
+      "size": 451
+     }
+    ]
+   }
+  },
   "pixel-vehicle-pack": {
    "repo": "opengameart-kenney-2d-art",
    "hash": "d7eb55246a52a8ba7fa45e65e1e90242d861311f",
@@ -365768,6 +365840,30 @@
       "name": "arrow_straight_side.svg",
       "url": "https://opengameart.org/sites/default/files/arrow_straight_side.svg",
       "size": 1235
+     }
+    ]
+   }
+  },
+  "road-block-kit": {
+   "repo": "opengameart-kenney-3d-art",
+   "hash": "d07287821718ad29687fb727a5e61207fcf164cf",
+   "bytes": 8072779,
+   "meta": {
+    "kind": "3d-art",
+    "group": "kenney-3d-art",
+    "category": "Kenney",
+    "name": "Road Block Kit",
+    "authors": [
+     "Kenney"
+    ],
+    "page": "https://opengameart.org/content/road-block-kit",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/preview_1416.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "kenney_road-block-kit_2.0.zip",
+      "url": "https://opengameart.org/sites/default/files/kenney_road-block-kit_2.0.zip",
+      "size": 8072779
      }
     ]
    }
@@ -438944,6 +439040,30 @@
       "name": "tactical_shield.zip",
       "url": "https://opengameart.org/sites/default/files/tactical_shield.zip",
       "size": 488888
+     }
+    ]
+   }
+  },
+  "tail-chair": {
+   "repo": "opengameart-3d-art-29",
+   "hash": "5d71ac7de4dee05443e2b13be2dbf91c2f119f4b",
+   "bytes": 749866,
+   "meta": {
+    "kind": "3d-art",
+    "group": "3d-art",
+    "category": "",
+    "name": "Tail Chair",
+    "authors": [
+     "AvWulf"
+    ],
+    "page": "https://opengameart.org/content/tail-chair",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/renderchairs_final.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "tailchair.zip",
+      "url": "https://opengameart.org/sites/default/files/tailchair.zip",
+      "size": 749866
      }
     ]
    }
