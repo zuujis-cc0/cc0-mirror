@@ -154,7 +154,7 @@
    "group": "2d-art",
    "category": "",
    "kind": "2d-art",
-   "bytes": 652278873
+   "bytes": 652279079
   },
   "opengameart-2d-art-4": {
    "group": "2d-art",
@@ -7276,6 +7276,30 @@
       "name": "Weapon-Tool-Package-#1.png",
       "url": "https://opengameart.org/sites/default/files/Weapon-Tool-Package-%231.png",
       "size": 1125
+     }
+    ]
+   }
+  },
+  "16x16-wood-tile": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "8b5ed376a331564ee6b060be3bf1fb2531987734",
+   "bytes": 206,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "16x16 wood tile",
+    "authors": [
+     "Darth Malware"
+    ],
+    "page": "https://opengameart.org/content/16x16-wood-tile",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/wood_12.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "wood_13.png",
+      "url": "https://opengameart.org/sites/default/files/wood_13.png",
+      "size": 206
      }
     ]
    }

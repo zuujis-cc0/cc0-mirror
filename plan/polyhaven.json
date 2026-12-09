@@ -46,7 +46,7 @@
    "group": "hdris-Interiors",
    "category": "Interiors",
    "kind": "hdris",
-   "bytes": 266515450
+   "bytes": 274490961
   },
   "polyhaven-hdris-mountains-and-hills": {
    "group": "hdris-Mountains & Hills",
@@ -7255,6 +7255,24 @@
     "page": "https://polyhaven.com/a/church_museum",
     "thumb_ext": "webp",
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/church_museum.png?width=192&height=192&format=webp&v=bdb98e76"
+   }
+  },
+  "church_museum_table": {
+   "repo": "polyhaven-hdris-interiors-2",
+   "hash": "01050fdf2c437549050a7285542e41534a94fe14",
+   "bytes": 7975511,
+   "meta": {
+    "kind": "hdris",
+    "group": "hdris-Interiors",
+    "category": "Interiors",
+    "name": "Church Museum Table",
+    "authors": [
+     "Greg Zaal",
+     "Jarod Guest"
+    ],
+    "page": "https://polyhaven.com/a/church_museum_table",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/church_museum_table.png?width=192&height=192&format=webp&v=f7bef7b7"
    }
   },
   "church_stairway": {
