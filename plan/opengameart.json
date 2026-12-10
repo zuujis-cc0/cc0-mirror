@@ -154,7 +154,7 @@
    "group": "2d-art",
    "category": "",
    "kind": "2d-art",
-   "bytes": 652279079
+   "bytes": 652658955
   },
   "opengameart-2d-art-4": {
    "group": "2d-art",
@@ -322,7 +322,7 @@
    "group": "3d-art",
    "category": "",
    "kind": "3d-art",
-   "bytes": 507654009
+   "bytes": 512734960
   },
   "opengameart-3d-art-3": {
    "group": "3d-art",
@@ -904,7 +904,7 @@
    "group": "music",
    "category": "",
    "kind": "music",
-   "bytes": 333170640
+   "bytes": 337371201
   },
   "opengameart-music-9": {
    "group": "music",
@@ -123564,6 +123564,30 @@
     ]
    }
   },
+  "creepy-rpg-boss": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "f19852ed54d2a12feed6f70831e2a11365bbae77",
+   "bytes": 2027,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Creepy RPG boss",
+    "authors": [
+     "Darth Malware"
+    ],
+    "page": "https://opengameart.org/content/creepy-rpg-boss",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/boss_4.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "boss_5.png",
+      "url": "https://opengameart.org/sites/default/files/boss_5.png",
+      "size": 2027
+     }
+    ]
+   }
+  },
   "creepy-textures": {
    "repo": "opengameart-texture-22",
    "hash": "8b8fff50ff078093a9bd4fd7e7036f7997a3a0f7",
@@ -125400,6 +125424,30 @@
       "name": "dannorder-crypt of dracula-cc0_0.png",
       "url": "https://opengameart.org/sites/default/files/dannorder-crypt%20of%20dracula-cc0_0.png",
       "size": 4017
+     }
+    ]
+   }
+  },
+  "cryptkin-free-animated-16x16-knight-and-slime": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "db4dea97d71f9529f1aec1895a95bf1e90e7c67f",
+   "bytes": 67350,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Cryptkin Free - Animated 16x16 Knight and Slime",
+    "authors": [
+     "callmenath"
+    ],
+    "page": "https://opengameart.org/content/cryptkin-free-animated-16x16-knight-and-slime",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/cover2x_2.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "cryptkinfree_v1.0.zip",
+      "url": "https://opengameart.org/sites/default/files/cryptkinfree_v1.0.zip",
+      "size": 67350
      }
     ]
    }
@@ -216967,6 +217015,30 @@
     ]
    }
   },
+  "guy-rotating-head": {
+   "repo": "opengameart-3d-art-29",
+   "hash": "2f872ef92f2af0113d1725e47bb2e0d9f4bfea7f",
+   "bytes": 3310641,
+   "meta": {
+    "kind": "3d-art",
+    "group": "3d-art",
+    "category": "",
+    "name": "Guy rotating head",
+    "authors": [
+     "sammie loves miauw"
+    ],
+    "page": "https://opengameart.org/content/guy-rotating-head",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/spritesheet_97.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "spritesheet_98.png",
+      "url": "https://opengameart.org/sites/default/files/spritesheet_98.png",
+      "size": 3310641
+     }
+    ]
+   }
+  },
   "guy-with-stick": {
    "repo": "opengameart-2d-art-5",
    "hash": "80c081b02677e37380bda02ca61a27c1fdde549f",
@@ -228880,6 +228952,30 @@
     ]
    }
   },
+  "hope-2": {
+   "repo": "opengameart-music-81",
+   "hash": "a69862bcb3aaba5dd37a3eb210e0a6cf00d7c3cc",
+   "bytes": 4200561,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "Hope",
+    "authors": [
+     "G_P"
+    ],
+    "page": "https://opengameart.org/content/hope-2",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "hope_2.mp3",
+      "url": "https://opengameart.org/sites/default/files/hope_2.mp3",
+      "size": 4200561
+     }
+    ]
+   }
+  },
   "hopeorchestral-battle-music": {
    "repo": "opengameart-music-18",
    "hash": "d52fe1b6baf5679869eb00622028fffa701c71fb",
@@ -233984,6 +234080,54 @@
       "name": "icon_set.zip",
       "url": "https://opengameart.org/sites/default/files/icon_set.zip",
       "size": 247424
+     }
+    ]
+   }
+  },
+  "iconbound-free-12-pixel-art-skill-icons-16x16": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "ba5dcc8fc9a82b8a45afee1e036b47df63608ec4",
+   "bytes": 92098,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Iconbound Free - 12 Pixel Art Skill Icons (16x16)",
+    "authors": [
+     "callmenath"
+    ],
+    "page": "https://opengameart.org/content/iconbound-free-12-pixel-art-skill-icons-16x16",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/cover2x_0.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "iconboundfree_v1.0.zip",
+      "url": "https://opengameart.org/sites/default/files/iconboundfree_v1.0.zip",
+      "size": 92098
+     }
+    ]
+   }
+  },
+  "iconbound-items-free-12-pixel-art-item-icons-16x16": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "0770ead7a27769c471603d8e84778763afd1c825",
+   "bytes": 90813,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Iconbound Items Free - 12 Pixel Art Item Icons (16x16)",
+    "authors": [
+     "callmenath"
+    ],
+    "page": "https://opengameart.org/content/iconbound-items-free-12-pixel-art-item-icons-16x16",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/cover2x_1.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "iconbounditemsfree_v1.0.zip",
+      "url": "https://opengameart.org/sites/default/files/iconbounditemsfree_v1.0.zip",
+      "size": 90813
      }
     ]
    }
@@ -267937,6 +268081,30 @@
     ]
    }
   },
+  "low-poly-porcelain-terrain-dioramas-6-tiles": {
+   "repo": "opengameart-3d-art-29",
+   "hash": "8cf6dbfd7302307add5d304565977950dc4aa145",
+   "bytes": 1770310,
+   "meta": {
+    "kind": "3d-art",
+    "group": "3d-art",
+    "category": "",
+    "name": "Low-poly porcelain terrain dioramas (6 tiles)",
+    "authors": [
+     "Mathieu Mari"
+    ],
+    "page": "https://opengameart.org/content/low-poly-porcelain-terrain-dioramas-6-tiles",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/preview-all.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "lowpoly-terrain-dioramas.zip",
+      "url": "https://opengameart.org/sites/default/files/lowpoly-terrain-dioramas.zip",
+      "size": 1770310
+     }
+    ]
+   }
+  },
   "low-poly-portal": {
    "repo": "opengameart-3d-art-10",
    "hash": "a706b7ee9e0c076fc61d6161c10d38ec322f4067",
@@ -280065,6 +280233,50 @@
       "name": "meat_hook_5.zip",
       "url": "https://opengameart.org/sites/default/files/meat_hook_5.zip",
       "size": 5563832
+     }
+    ]
+   }
+  },
+  "meats": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "22caa71dbc49f86daeaa8e58143a5c4ddd5a37d2",
+   "bytes": 13482,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "meats",
+    "authors": [
+     "mossy_foe"
+    ],
+    "page": "https://opengameart.org/content/meats",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/meats.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "meats_0.png",
+      "url": "https://opengameart.org/sites/default/files/meats_0.png",
+      "size": 6522
+     },
+     {
+      "name": "meat_1.png",
+      "url": "https://opengameart.org/sites/default/files/meat_1.png",
+      "size": 2841
+     },
+     {
+      "name": "meat_slab.png",
+      "url": "https://opengameart.org/sites/default/files/meat_slab.png",
+      "size": 1305
+     },
+     {
+      "name": "intestines_.png",
+      "url": "https://opengameart.org/sites/default/files/intestines_.png",
+      "size": 1884
+     },
+     {
+      "name": "meat_sticks.png",
+      "url": "https://opengameart.org/sites/default/files/meat_sticks.png",
+      "size": 930
      }
     ]
    }
@@ -428278,6 +428490,35 @@
       "name": "FreeArt_stoneblocks.zip",
       "url": "https://opengameart.org/sites/default/files/FreeArt_stoneblocks.zip",
       "size": 139701
+     }
+    ]
+   }
+  },
+  "stonecrypt-free-16x16-dungeon-tileset-godot-4-ready": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "ce20e6f5a9699834aa8c1003140ebc7cfadc741c",
+   "bytes": 114106,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Stonecrypt Free - 16x16 Dungeon Tileset (Godot 4 ready)",
+    "authors": [
+     "callmenath"
+    ],
+    "page": "https://opengameart.org/content/stonecrypt-free-16x16-dungeon-tileset-godot-4-ready",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/cover_162.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "stonecryptfree_v1.0_1.zip",
+      "url": "https://opengameart.org/sites/default/files/stonecryptfree_v1.0_1.zip",
+      "size": 22405
+     },
+     {
+      "name": "cover_163.png",
+      "url": "https://opengameart.org/sites/default/files/cover_163.png",
+      "size": 91701
      }
     ]
    }
