@@ -4,7 +4,7 @@
    "group": "hdris-Abandoned & Ruins",
    "category": "Abandoned & Ruins",
    "kind": "hdris",
-   "bytes": 521943763
+   "bytes": 530058199
   },
   "polyhaven-hdris-coast-and-water": {
    "group": "hdris-Coast & Water",
@@ -18548,6 +18548,24 @@
     "page": "https://polyhaven.com/a/korean_public_payphone_01",
     "thumb_ext": "webp",
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/korean_public_payphone_01.png?width=192&height=192&format=webp&v=c252621d"
+   }
+  },
+  "kourion_stadium": {
+   "repo": "polyhaven-hdris-abandoned-and-ruins",
+   "hash": "f1e37393dd9a570b5d2c1489f7392fd371eaa4b8",
+   "bytes": 8114436,
+   "meta": {
+    "kind": "hdris",
+    "group": "hdris-Abandoned & Ruins",
+    "category": "Abandoned & Ruins",
+    "name": "Kourion Stadium",
+    "authors": [
+     "Dimitrios Savva",
+     "Jarod Guest"
+    ],
+    "page": "https://polyhaven.com/a/kourion_stadium",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/kourion_stadium.png?width=192&height=192&format=webp&v=29e7f4cb"
    }
   },
   "lacquered_cherry_wood": {
