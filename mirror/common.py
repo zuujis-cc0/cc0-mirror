@@ -47,13 +47,24 @@ def _wait_turn(url):
         time.sleep(ready - now)
 
 
+class _EncodedRedirect(urllib.request.HTTPRedirectHandler):
+    """Percent-encode what a redirect leaves raw: ambientCG's download server refuses a literal "^" in the path."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        newurl = urllib.parse.quote(newurl, safe=":/?#[]@!$&'()*+,;=%-._~")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_opener = urllib.request.build_opener(_EncodedRedirect)
+
+
 def get(url, tries=5, timeout=120):
     """The body of url, retrying network errors and 5xx/429 with backoff."""
     for attempt in range(tries):
         _wait_turn(url)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with _opener.open(req, timeout=timeout) as r:
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code not in (429, 500, 502, 503, 504) or attempt == tries - 1:

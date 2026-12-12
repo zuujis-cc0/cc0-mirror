@@ -1,11 +1,14 @@
 """Unit tests: python3 -m unittest discover -s tests (no network)."""
+import io
 import json
 import struct
 import tempfile
 import unittest
+import urllib.request
+import zipfile
 from pathlib import Path
 
-from mirror import gltf_split, plan, sync
+from mirror import common, gltf_split, plan, sync
 from mirror.common import REPO_LIMIT, slug
 
 
@@ -96,6 +99,21 @@ class TemplateTest(unittest.TestCase):
         self.assertIn(f"repository: {sync.CODE_REPO}", text)
         minute, hour, _, _, dow = sync.cron_for("polyhaven-models-nature-2").split()
         self.assertTrue(0 <= int(minute) < 60 and 0 <= int(hour) < 24 and 0 <= int(dow) < 7)
+
+
+class DownloadTest(unittest.TestCase):
+    def test_redirect_with_a_caret_is_encoded(self):
+        req = urllib.request.Request("https://example.org/get")
+        out = common._EncodedRedirect().redirect_request(
+            req, None, 302, "", {}, "https://example.org/3^Additional%20Maps/a b.zip?x=1")
+        self.assertEqual(out.full_url, "https://example.org/3%5EAdditional%20Maps/a%20b.zip?x=1")
+
+    def test_only_a_readable_zip_is_unpacked(self):
+        good = io.BytesIO()
+        with zipfile.ZipFile(good, "w") as z:
+            z.writestr("a.txt", "hello")
+        self.assertTrue(sync.readable_zip(good.getvalue()))
+        self.assertFalse(sync.readable_zip(b"Rar! not a zip"))
 
 
 class CatalogTest(unittest.TestCase):

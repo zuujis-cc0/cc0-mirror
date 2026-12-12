@@ -27,6 +27,7 @@ import sys
 import tempfile
 import urllib.parse
 import zipfile
+import zlib
 from pathlib import Path
 
 from mirror import gltf_split
@@ -162,6 +163,20 @@ def safe_member(name):
     return "/".join(parts)
 
 
+def archive_path(f):
+    """Where an archive goes when it is kept as it is: its folder's name plus its own extension."""
+    return f["path"] + posixpath.splitext(urllib.parse.urlsplit(f["url"]).path)[1]
+
+
+def readable_zip(data):
+    """Whether every member of the ZIP can be read: some uploads are misnamed, damaged or encrypted."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            return z.testzip() is None
+    except (zipfile.BadZipFile, zlib.error, NotImplementedError, RuntimeError, EOFError, ValueError):
+        return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("source")
@@ -271,7 +286,11 @@ def main():
         kind = f.get("unzip")
         if kind == "7z" and not shutil.which("7z"):
             kind = None  # no 7z tool here: keep the archive as it is
-            f = dict(f, path=f["path"] + posixpath.splitext(urllib.parse.urlsplit(f["url"]).path)[1])
+            f = dict(f, path=archive_path(f))
+        elif kind and kind != "7z" and not readable_zip(data):
+            print(f"{f['url']}: not a readable ZIP; kept as it is")
+            kind = None
+            f = dict(f, path=archive_path(f))
         if kind == "7z":
             with tempfile.TemporaryDirectory() as tmp:
                 arc = Path(tmp) / ("a" + posixpath.splitext(urllib.parse.urlsplit(f["url"]).path)[1])
