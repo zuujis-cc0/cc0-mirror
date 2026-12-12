@@ -38,7 +38,7 @@ cc0-mirror (this repository)                          each mirror repository
   last repository of their category while it stays under 900 MB; then a new one (`-2`, `-3`, ...) is started.
 - **`mirror/sync.py`**: `--seed` creates a repository and pushes what it needs to fill itself. `--self DIR` (what
   `update.yml` runs) downloads every file (checked against the source's size, and MD5 where given; ZIPs, 7z and RAR
-  unpacked; unchanged assets carried over without downloading), writes `previews/`, `README.md`, `MANIFEST.tsv` and
+  unpacked, except archives of over 100,000 files, which stay packed; unchanged assets carried over without downloading), writes `previews/`, `README.md`, `MANIFEST.tsv` and
   `.mirror.json`, runs the repository's check and pushes. `--dry-run` fills a fresh copy in `work/`, touching nothing.
 - **`mirror/catalog.py`**: the catalogue, [cc0-catalog](https://github.com/zuujis-cc0/cc0-catalog): every asset
   regrouped by what it is (wood, stone, skies, furniture...) across sources, a page per topic with a picture of each

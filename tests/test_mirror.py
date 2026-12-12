@@ -116,6 +116,12 @@ class DownloadTest(unittest.TestCase):
         self.assertFalse(sync.readable_zip(b"Rar! not a zip"))
 
 
+class ArchiveTest(unittest.TestCase):
+    def test_7z_listing_counts_files_only(self):
+        listing = "7-Zip\n\n----------\nPath = d\nAttributes = D\n\nPath = d/a.png\nAttributes = A\n\nPath = b.png\nFolder = -\n\n"
+        self.assertEqual(sync.files_in_7z(listing), 2)
+
+
 class CatalogTest(unittest.TestCase):
     def test_topics_group_across_sources(self):
         from mirror.catalog import TOPICS, topic_of

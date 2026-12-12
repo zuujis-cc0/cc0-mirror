@@ -40,6 +40,8 @@ GENERATED = {"README.md", "MANIFEST.tsv", ".mirror.json", "LICENSE", ".github/wo
 # change its workflows, so --self leaves .github/workflows/ alone; other template files it updates itself).
 TEMPLATE_VERSION = 3
 BOT = ("github-actions[bot]", "41898282+github-actions[bot]@users.noreply.github.com")
+# An archive with more files than this stays packed: a few uploads hold millions of sprites, which kill the runner.
+MAX_UNPACKED_FILES = 100_000
 # Files a ZIP may hold that are not part of the asset.
 JUNK = ("__MACOSX/", ".DS_Store", "Thumbs.db", "desktop.ini")
 
@@ -168,6 +170,22 @@ def archive_path(f):
     return f["path"] + posixpath.splitext(urllib.parse.urlsplit(f["url"]).path)[1]
 
 
+def files_in_7z(listing):
+    """How many files `7z l -slt` lists (folders are not counted)."""
+    entries = listing.split("----------\n", 1)[-1].split("\n\n")
+    return sum(1 for e in entries if "Path = " in e and "Folder = +" not in e and "Attributes = D" not in e)
+
+
+def too_many_files(data, kind):
+    if kind != "7z":
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            return sum(not m.is_dir() for m in z.infolist()) > MAX_UNPACKED_FILES
+    with tempfile.TemporaryDirectory() as tmp:
+        arc = Path(tmp) / "a"
+        arc.write_bytes(data)
+        return files_in_7z(run("7z", "l", "-slt", str(arc), check=False).stdout) > MAX_UNPACKED_FILES
+
+
 def readable_zip(data):
     """Whether every member of the ZIP can be read: some uploads are misnamed, damaged or encrypted."""
     try:
@@ -289,6 +307,10 @@ def main():
             f = dict(f, path=archive_path(f))
         elif kind and kind != "7z" and not readable_zip(data):
             print(f"{f['url']}: not a readable ZIP; kept as it is")
+            kind = None
+            f = dict(f, path=archive_path(f))
+        if kind and too_many_files(data, kind):
+            print(f"{f['url']}: over {MAX_UNPACKED_FILES} files; kept packed")
             kind = None
             f = dict(f, path=archive_path(f))
         if kind == "7z":
