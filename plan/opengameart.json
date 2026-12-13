@@ -154,7 +154,7 @@
    "group": "2d-art",
    "category": "",
    "kind": "2d-art",
-   "bytes": 652680222
+   "bytes": 652970196
   },
   "opengameart-2d-art-4": {
    "group": "2d-art",
@@ -322,7 +322,7 @@
    "group": "3d-art",
    "category": "",
    "kind": "3d-art",
-   "bytes": 512734960
+   "bytes": 582487196
   },
   "opengameart-3d-art-3": {
    "group": "3d-art",
@@ -946,7 +946,7 @@
    "group": "sound-effect",
    "category": "",
    "kind": "sound-effect",
-   "bytes": 252090362
+   "bytes": 257378258
   },
   "opengameart-sound-effect-2": {
    "group": "sound-effect",
@@ -4420,6 +4420,30 @@
       "name": "monster_-_starninjas.zip",
       "url": "https://opengameart.org/sites/default/files/monster_-_starninjas.zip",
       "size": 244777
+     }
+    ]
+   }
+  },
+  "16-rigged-anime-cat-characters": {
+   "repo": "opengameart-3d-art-29",
+   "hash": "ff4115efafc68064dad1d125c29cf37ff9ff845a",
+   "bytes": 69752236,
+   "meta": {
+    "kind": "3d-art",
+    "group": "3d-art",
+    "category": "",
+    "name": "16 Rigged Anime Cat Characters",
+    "authors": [
+     "Vector Meldrew"
+    ],
+    "page": "https://opengameart.org/content/16-rigged-anime-cat-characters",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/screenshot-1-characters.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "free-vrchat-avatars-cat-fbx.zip",
+      "url": "https://opengameart.org/sites/default/files/free-vrchat-avatars-cat-fbx.zip",
+      "size": 69752236
      }
     ]
    }
@@ -344772,6 +344796,30 @@
     ]
    }
   },
+  "player-5": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "42dad55c7d696640264540edbc5855a4dca324b3",
+   "bytes": 288544,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "player",
+    "authors": [
+     "khaledpng"
+    ],
+    "page": "https://opengameart.org/content/player-5",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/attack123_2.gif",
+    "thumb_ext": "gif",
+    "files": [
+     {
+      "name": "player_2.zip",
+      "url": "https://opengameart.org/sites/default/files/player_2.zip",
+      "size": 288544
+     }
+    ]
+   }
+  },
   "player-for-an-rpg": {
    "repo": "opengameart-2d-art-27",
    "hash": "58b724d9133ea803ecee31c43569c95ee52a889c",
@@ -397103,6 +397151,35 @@
     ]
    }
   },
+  "simple-sprite": {
+   "repo": "opengameart-2d-art-32",
+   "hash": "5c7f38ef1b78395fdfad6a3a50e5f782df12a14e",
+   "bytes": 1430,
+   "meta": {
+    "kind": "2d-art",
+    "group": "2d-art",
+    "category": "",
+    "name": "Simple Sprite",
+    "authors": [
+     "Darth Malware"
+    ],
+    "page": "https://opengameart.org/content/simple-sprite",
+    "thumb": "https://opengameart.org/sites/default/files/styles/medium/public/sprite_21.png",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "sprite_22.png",
+      "url": "https://opengameart.org/sites/default/files/sprite_22.png",
+      "size": 1033
+     },
+     {
+      "name": "sprite-1_1.png",
+      "url": "https://opengameart.org/sites/default/files/sprite-1_1.png",
+      "size": 397
+     }
+    ]
+   }
+  },
   "simple-sprites": {
    "repo": "opengameart-2d-art-20",
    "hash": "69d05d809fd8cd1497142274e93a6d2ce929ea15",
@@ -411130,6 +411207,30 @@
       "name": "imagestartvfx_0.ogg",
       "url": "https://opengameart.org/sites/default/files/imagestartvfx_0.ogg",
       "size": 13495
+     }
+    ]
+   }
+  },
+  "sound-effect-large-fan-loop": {
+   "repo": "opengameart-sound-effect-12",
+   "hash": "35194bd3c40b9ad93127c392e45709110df2f87c",
+   "bytes": 5287896,
+   "meta": {
+    "kind": "sound-effect",
+    "group": "sound-effect",
+    "category": "",
+    "name": "Sound Effect Large Fan Loop",
+    "authors": [
+     "Kresiek The Furry"
+    ],
+    "page": "https://opengameart.org/content/sound-effect-large-fan-loop",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "sfx_zonec_largefanloop.wav",
+      "url": "https://opengameart.org/sites/default/files/sfx_zonec_largefanloop.wav",
+      "size": 5287896
      }
     ]
    }
