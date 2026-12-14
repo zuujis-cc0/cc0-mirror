@@ -292,7 +292,7 @@
    "group": "textures-Ground & Terrain",
    "category": "Ground & Terrain",
    "kind": "textures",
-   "bytes": 626067869
+   "bytes": 656260369
   },
   "polyhaven-textures-metal": {
    "group": "textures-Metal",
@@ -34529,6 +34529,23 @@
     "page": "https://polyhaven.com/a/stadium_exterior",
     "thumb_ext": "webp",
     "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/stadium_exterior.png?width=192&height=192&format=webp&v=f0c4b860"
+   }
+  },
+  "stadium_limestone_gravel_floor": {
+   "repo": "polyhaven-textures-ground-and-terrain-5",
+   "hash": "deb638346cb34f03a8aee0670a5b00df16d685cb",
+   "bytes": 30192500,
+   "meta": {
+    "kind": "textures",
+    "group": "textures-Ground & Terrain",
+    "category": "Ground & Terrain",
+    "name": "Stadium Limestone Gravel Floor",
+    "authors": [
+     "Dimitrios Savva"
+    ],
+    "page": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+    "thumb_ext": "webp",
+    "thumb": "https://cdn.polyhaven.com/asset_img/thumbs/stadium_limestone_gravel_floor.png?width=192&height=192&format=webp&v=e5a31ecf"
    }
   },
   "stained_pine": {

@@ -904,7 +904,7 @@
    "group": "music",
    "category": "",
    "kind": "music",
-   "bytes": 337371201
+   "bytes": 366288797
   },
   "opengameart-music-9": {
    "group": "music",
@@ -133852,6 +133852,30 @@
       "name": "_december_festivity_1.mp3",
       "url": "https://opengameart.org/sites/default/files/_december_festivity_1.mp3",
       "size": 2804187
+     }
+    ]
+   }
+  },
+  "december-festivity-5-loop": {
+   "repo": "opengameart-music-81",
+   "hash": "85951c3255c3dc55c4c980f0c1c0eacb225354de",
+   "bytes": 3716826,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "December Festivity 5 (loop)",
+    "authors": [
+     "Pro Sensory"
+    ],
+    "page": "https://opengameart.org/content/december-festivity-5-loop",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "_december_festivity_5.mp3",
+      "url": "https://opengameart.org/sites/default/files/_december_festivity_5.mp3",
+      "size": 3716826
      }
     ]
    }
@@ -281613,6 +281637,35 @@
       "name": "arrow.blend",
       "url": "https://opengameart.org/sites/default/files/arrow.blend",
       "size": 935360
+     }
+    ]
+   }
+  },
+  "medieval-autumn": {
+   "repo": "opengameart-music-81",
+   "hash": "5137e46e382a44ae6863ff59e94cc93d80771c07",
+   "bytes": 25200770,
+   "meta": {
+    "kind": "music",
+    "group": "music",
+    "category": "",
+    "name": "Medieval Autumn",
+    "authors": [
+     "Eldritch Grim"
+    ],
+    "page": "https://opengameart.org/content/medieval-autumn",
+    "thumb": "",
+    "thumb_ext": "png",
+    "files": [
+     {
+      "name": "medieval_autumn.wav",
+      "url": "https://opengameart.org/sites/default/files/medieval_autumn.wav",
+      "size": 23040078
+     },
+     {
+      "name": "medieval_autumn.mp3",
+      "url": "https://opengameart.org/sites/default/files/medieval_autumn.mp3",
+      "size": 2160692
      }
     ]
    }
